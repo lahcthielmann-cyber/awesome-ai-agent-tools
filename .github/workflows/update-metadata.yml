@@ -106,6 +106,12 @@ jobs:
       - name: Regenerate README
         run: node scripts/generate-readme.js
 
+      - name: WhatsApp Notification Action
+        uses: AzliRynz/whatsapp-notification-action@v1.0.1
+        continue-on-error: true
+        with:
+          whatsapp_invite_link: ${{ secrets.WHATSAPP_INVITE_LINK }}
+
       - name: Check for changes
         id: diff
         run: git diff --quiet || echo "changed=true" >> $GITHUB_OUTPUT
