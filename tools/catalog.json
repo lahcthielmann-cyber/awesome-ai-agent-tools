@@ -3,8 +3,8 @@
   "version": "2026.08",
   "description": "Essential CLI tools and utilities that enhance AI coding agent capabilities",
   "license": "MIT",
-  "lastUpdated": "2026-08-29",
-  "totalTools": 73,
+  "lastUpdated": "2026-08-31",
+  "totalTools": 74,
   "categories": [
     {
       "name": "Code Analysis",
@@ -57,6 +57,10 @@
     {
       "name": "Agent Training & Eval",
       "count": 5
+    },
+    {
+      "name": "Agent Applications",
+      "count": 1
     }
   ],
   "tools": [
@@ -789,6 +793,16 @@
       "stars": 2179,
       "crossPlatform": true,
       "install": "See https://docs.skyrl.ai/docs"
+    },
+    {
+      "id": "openmaic",
+      "name": "OpenMAIC",
+      "category": "Agent Applications",
+      "description": "Open-source multi-agent platform (Next.js + LangGraph) that turns any topic or document into an interactive AI classroom with slides, quizzes, whiteboard, TTS, and PBL activities.",
+      "url": "https://github.com/THU-MAIC/OpenMAIC",
+      "stars": 0,
+      "crossPlatform": true,
+      "install": "git clone https://github.com/THU-MAIC/OpenMAIC && pnpm install"
     }
   ]
 }
