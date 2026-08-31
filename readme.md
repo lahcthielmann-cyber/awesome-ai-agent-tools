@@ -22,7 +22,7 @@
 
 ---
 
-**637** installable components across **8** categories. Every entry is sourced from real projects with provenance and install commands. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
+**639** installable components across **8** categories. Every entry is sourced from real projects with provenance and install commands. Works with Claude Code, OpenCode, Codex, Cursor, Gemini CLI, Copilot, and 30+ AI coding assistants.
 
 ## Contents
 
@@ -57,8 +57,8 @@
 - Databases: 13
 - Search: 11
 - Communication: 10
+- Agent Orchestration: 10
 - DevOps: 9
-- Agent Orchestration: 9
 - Security: 7
 - Official Reference: 6
 - Browser Automation: 6
@@ -104,7 +104,7 @@
 
 ## Plugins
 
-- Claude Code: 9
+- Claude Code: 10
 - OpenCode: 9
 - Cross-Tool: 7
 - Cursor: 6
@@ -155,11 +155,11 @@
 | Library         | Count | Description                                                                 | Folder                   |
 | --------------- | ----- | --------------------------------------------------------------------------- | ------------------------ |
 | **Skills**      | 97    | Reusable AI agent skills following the SKILL.md standard                    | [skills/](skills/)       |
-| **MCPs**        | 136   | Curated Model Context Protocol servers for AI-assisted development          | [mcps/](mcps/)           |
+| **MCPs**        | 137   | Curated Model Context Protocol servers for AI-assisted development          | [mcps/](mcps/)           |
 | **Agent Loops** | 115   | Repeatable AI-agent workflows with feedback loops                           | [loops/](loops/)         |
 | **Subagents**   | 34    | Specialized agent definitions with model routing                            | [subagents/](subagents/) |
 | **Hooks**       | 25    | Production-ready Claude Code hooks for security, automation, and quality    | [hooks/](hooks/)         |
-| **Plugins**     | 54    | Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms          | [plugins/](plugins/)     |
+| **Plugins**     | 55    | Extensions for Claude Code, OpenCode, Cursor, and 6 more platforms          | [plugins/](plugins/)     |
 | **Prompts**     | 103   | Curated prompt collections and marketplaces for AI coding agents            | [prompts/](prompts/)     |
 | **Tools**       | 73    | Essential CLI tools and utilities that enhance AI coding agent capabilities | [tools/](tools/)         |
 

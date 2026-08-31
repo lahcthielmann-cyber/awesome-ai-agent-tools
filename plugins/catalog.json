@@ -3,12 +3,12 @@
   "version": "2026.08",
   "description": "Plugins, extensions, and rules for AI coding agents (Claude Code, OpenCode, Cursor, Copilot, Windsurf, Aider, JetBrains)",
   "license": "MIT",
-  "lastUpdated": "2026-08-20",
-  "totalPlugins": 54,
+  "lastUpdated": "2026-08-31",
+  "totalPlugins": 55,
   "categories": [
     {
       "name": "Claude Code",
-      "count": 9
+      "count": 10
     },
     {
       "name": "OpenCode",
@@ -679,6 +679,18 @@
       "websiteUrl": "https://change8.dev",
       "installCommand": "Browse at change8.dev",
       "license": "N/A"
+    },
+    {
+      "id": "small-business",
+      "name": "Small Business",
+      "category": "Claude Code",
+      "platform": "Claude Code",
+      "stars": null,
+      "installs": null,
+      "description": "Pre-built small business workflows (payroll planning, month-end close, weekly briefs, growth campaigns) using QuickBooks, PayPal, HubSpot, Docusign, Google Workspace, Microsoft 365, Canva, Slack, Square, and Stripe, with approval required on every step that touches money or customers",
+      "websiteUrl": "https://claude.ai/plugins",
+      "installCommand": "claude plugin marketplace add knowledge-work-plugins; claude plugin install small-business@knowledge-work-plugins",
+      "license": "Proprietary"
     },
     {
       "id": "flutter-agent-plugins",
